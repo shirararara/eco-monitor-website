@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoMonitoring – Сенсори</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+
+    <script defer src="js/app.js"></script>
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">EcoMonitoring</div>
+        <ul class="menu">
+            <li><a href="index.html">📈 Графік</a></li>
+            <li><a href="map.html">🗺 Карта</a></li>
+            <li class="active"><a href="sensors.html">🛰 Сенсори</a></li>
+            <li><a href="notifications.html">🔔 Сповіщення</a></li>
+            <li><a href="reports.html">📑 Звіти</a></li>
+            <li><a href="help.html">❓ Довідка</a></li>
+            <li><a href="settings.html">⚙ Налаштування</a></li>
+            <li><a href="saved.html">💾 Збережені</a></li>
+        </ul>
+    </aside>
+
+    <!-- Topbar -->
+    <header class="topbar">
+        <input class="search" id="searchInput" type="text" placeholder="Пошук міст, сенсорів, сторінок…">
+        <div class="top-info">
+            <span class="date" id="dateField"></span>
+            <span class="weather">+4°C ☁️</span>
+        </div>
+        <button id="themeToggle" class="theme-btn">🌙</button>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="content sensors-layout">
+
+        <h1 class="page-title">Список сенсорів</h1>
+
+        <div class="panel-card sensors-table-card">
+            <table class="sensors-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Місто</th>
+                        <th>PM2.5</th>
+                        <th>Статус</th>
+                        <th>Останнє оновлення</th>
+                    </tr>
+                </thead>
+                <tbody id="sensorsList">
+
+                    <!-- JS буде генерувати рядки таблиці -->
+                    <!-- Приклад рядка:
+                    <tr>
+                        <td>101</td>
+                        <td>Львів</td>
+                        <td>18</td>
+                        <td><span class="status ok">Норма</span></td>
+                        <td>12:42</td>
+                    </tr>
+                    -->
+
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+
+</body>
+</html>

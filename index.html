@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <title>EcoMonitoring – Графік</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+
+    <script defer src="js/chart.js"></script>
+    <script defer src="js/app.js"></script>
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">EcoMonitoring</div>
+        <ul class="menu">
+            <li class="active"><a href="index.html">📈 Графік</a></li>
+            <li><a href="map.html">🗺 Карта</a></li>
+            <li><a href="sensors.html">🛰 Сенсори</a></li>
+            <li><a href="notifications.html">🔔 Сповіщення</a></li>
+            <li><a href="reports.html">📑 Звіти</a></li>
+            <li><a href="help.html">❓ Довідка</a></li>
+            <li><a href="settings.html">⚙ Налаштування</a></li>
+            <li><a href="saved.html">💾 Збережені</a></li>
+        </ul>
+    </aside>
+
+    <!-- Topbar -->
+    <header class="topbar">
+        <input class="search" id="searchInput" type="text" placeholder="Пошук міст, сенсорів, сторінок…">
+        <div class="top-info">
+            <span class="date" id="dateField"></span>
+            <span class="weather">+4°C ☁️</span>
+        </div>
+        <button id="themeToggle" class="theme-btn">🌙</button>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="content dashboard">
+
+        <div class="page-title">
+            <h1>Моніторинг PM2.5</h1>
+            <div class="filters">
+                <button class="filter-btn active" data-range="24h">24 години</button>
+                <button class="filter-btn" data-range="7d">7 днів</button>
+                <button class="filter-btn" data-range="30d">30 днів</button>
+            </div>
+        </div>
+
+        <!-- Summary cards -->
+        <div class="stats-row">
+            <div class="stat-card">
+                <h3>Поточний PM2.5</h3>
+                <p id="pmNow">—</p>
+            </div>
+            <div class="stat-card">
+                <h3>Середнє за період</h3>
+                <p id="pmAvg">—</p>
+            </div>
+            <div class="stat-card">
+                <h3>Максимум</h3>
+                <p id="pmMax">—</p>
+            </div>
+            <div class="stat-card">
+                <h3>Мінімум</h3>
+                <p id="pmMin">—</p>
+            </div>
+        </div>
+
+        <!-- Chart block -->
+        <div class="chart-block">
+            <canvas id="pmChart"></canvas>
+        </div>
+
+        <!-- News / Events -->
+        <div class="events-block">
+            <h2>Останні події</h2>
+            <ul id="eventsList">
+                <li>📡 Дані оновлено успішно</li>
+                <li>🌱 Поточний стан повітря: норма</li>
+                <li>⚙ Система працює стабільно</li>
+            </ul>
+        </div>
+
+    </main>
+
+</body>
+</html>

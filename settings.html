@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoMonitoring – Налаштування</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+
+    <script defer src="js/app.js"></script>
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">EcoMonitoring</div>
+        <ul class="menu">
+            <li><a href="index.html">📈 Графік</a></li>
+            <li><a href="map.html">🗺 Карта</a></li>
+            <li><a href="sensors.html">🛰 Сенсори</a></li>
+            <li><a href="notifications.html">🔔 Сповіщення</a></li>
+            <li><a href="reports.html">📑 Звіти</a></li>
+            <li><a href="help.html">❓ Довідка</a></li>
+            <li class="active"><a href="settings.html">⚙ Налаштування</a></li>
+            <li><a href="saved.html">💾 Збережені</a></li>
+        </ul>
+    </aside>
+
+    <!-- Topbar -->
+    <header class="topbar">
+        <input class="search" id="searchInput" type="text" placeholder="Пошук міст, сенсорів, сторінок…">
+        <div class="top-info">
+            <span class="date" id="dateField"></span>
+            <span class="weather">+4°C ☁️</span>
+        </div>
+        <button id="themeToggle" class="theme-btn">🌙</button>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="content settings-layout">
+
+        <h1 class="page-title">Налаштування системи</h1>
+
+        <div class="settings-grid">
+
+            <!-- Theme -->
+            <div class="panel-card setting-card">
+                <h2>Тема</h2>
+                <select id="themeSelect">
+                    <option value="dark" selected>Темна</option>
+                    <option value="light">Світла</option>
+                </select>
+            </div>
+
+            <!-- Language -->
+            <div class="panel-card setting-card">
+                <h2>Мова інтерфейсу</h2>
+                <select id="langSelect">
+                    <option value="uk" selected>Українська</option>
+                    <option value="en">English</option>
+                </select>
+            </div>
+
+            <!-- Units -->
+            <div class="panel-card setting-card">
+                <h2>Одиниці вимірювання</h2>
+                <select id="unitSelect">
+                    <option value="metric" selected>Метрична система</option>
+                    <option value="imperial">Імперська система</option>
+                </select>
+            </div>
+
+            <!-- Notifications -->
+            <div class="panel-card setting-card">
+                <h2>Сповіщення</h2>
+                <label>
+                    <input type="checkbox" id="notifAir" checked>
+                    Повітря (AQI)
+                </label>
+                <label>
+                    <input type="checkbox" id="notifSensors" checked>
+                    Сенсори
+                </label>
+                <label>
+                    <input type="checkbox" id="notifSystem" checked>
+                    Система
+                </label>
+            </div>
+
+            <!-- Account -->
+            <div class="panel-card setting-card">
+                <h2>Обліковий запис</h2>
+                <button class="btn-small">Змінити пароль</button>
+                <button class="btn-small">Вийти з системи</button>
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoMonitoring – Довідка</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+
+    <script defer src="js/app.js"></script>
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">EcoMonitoring</div>
+        <ul class="menu">
+            <li><a href="index.html">📈 Графік</a></li>
+            <li><a href="map.html">🗺 Карта</a></li>
+            <li><a href="sensors.html">🛰 Сенсори</a></li>
+            <li><a href="notifications.html">🔔 Сповіщення</a></li>
+            <li><a href="reports.html">📑 Звіти</a></li>
+            <li class="active"><a href="help.html">❓ Довідка</a></li>
+            <li><a href="settings.html">⚙ Налаштування</a></li>
+            <li><a href="saved.html">💾 Збережені</a></li>
+        </ul>
+    </aside>
+
+    <!-- Topbar -->
+    <header class="topbar">
+        <input class="search" id="searchInput" type="text" placeholder="Пошук міст, сенсорів, сторінок…">
+        <div class="top-info">
+            <span class="date" id="dateField"></span>
+            <span class="weather">+4°C ☁️</span>
+        </div>
+        <button id="themeToggle" class="theme-btn">🌙</button>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="content help-layout">
+
+        <h1 class="page-title">Довідка та корисна інформація</h1>
+
+        <div class="panel-card help-block">
+            <h2>Що таке EcoMonitoring?</h2>
+            <p>
+                EcoMonitoring – це система моніторингу якості повітря, яка аналізує рівні PM2.5,
+                PM10 та інші показники у реальному часі. Дані збираються з різних міст, 
+                обробляються та відображаються у зручному інтерфейсі.
+            </p>
+        </div>
+
+        <div class="panel-card help-block">
+            <h2>Як переміщатися по системі?</h2>
+            <ul>
+                <li><strong>Графік:</strong> перегляд динаміки забруднення.</li>
+                <li><strong>Карта:</strong> стан повітря у містах України.</li>
+                <li><strong>Сенсори:</strong> детальна таблиця сенсорів та їхні значення.</li>
+                <li><strong>Сповіщення:</strong> важливі події та попередження.</li>
+                <li><strong>Звіти:</strong> генерація PDF/CSV.</li>
+                <li><strong>Налаштування:</strong> персоналізація інтерфейсу.</li>
+            </ul>
+        </div>
+
+        <div class="panel-card help-block">
+            <h2>Часті питання (FAQ)</h2>
+            <ul>
+                <li><strong>Звідки беруться дані?</strong>  
+                    Система використовує дані сенсорів, встановлених у містах України.
+                </li>
+                <li><strong>Як оновлюються показники?</strong>  
+                    Оновлення відбувається автоматично у реальному часі.
+                </li>
+                <li><strong>Що означають кольори AQI?</strong>  
+                    <br>🟢 Норма  
+                    <br>🟡 Увага  
+                    <br>🔴 Погано
+                </li>
+            </ul>
+        </div>
+
+        <div class="panel-card help-block">
+            <h2>Підтримка</h2>
+            <p>Якщо у вас виникли питання, зверніться у службу підтримки:</p>
+            <p><strong>Email:</strong> support@ecomonitoring.ua</p>
+        </div>
+
+    </main>
+
+</body>
+</html>

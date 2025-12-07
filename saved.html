@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoMonitoring – Збережені</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+
+    <script defer src="js/app.js"></script>
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">EcoMonitoring</div>
+        <ul class="menu">
+            <li><a href="index.html">📈 Графік</a></li>
+            <li><a href="map.html">🗺 Карта</a></li>
+            <li><a href="sensors.html">🛰 Сенсори</a></li>
+            <li><a href="notifications.html">🔔 Сповіщення</a></li>
+            <li><a href="reports.html">📑 Звіти</a></li>
+            <li><a href="help.html">❓ Довідка</a></li>
+            <li><a href="settings.html">⚙ Налаштування</a></li>
+            <li class="active"><a href="saved.html">💾 Збережені</a></li>
+        </ul>
+    </aside>
+
+    <!-- Topbar -->
+    <header class="topbar">
+        <input class="search" id="searchInput" type="text" placeholder="Пошук міст, сенсорів, сторінок…">
+        <div class="top-info">
+            <span class="date" id="dateField"></span>
+            <span class="weather">+4°C ☁️</span>
+        </div>
+        <button id="themeToggle" class="theme-btn">🌙</button>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="content saved-layout">
+
+        <h1 class="page-title">Збережені елементи</h1>
+
+        <div class="panel-card saved-info">
+            <p>Тут відображатимуться міста, графіки, сенсори або будь-які елементи, які ви додали до “обраного”.</p>
+        </div>
+
+        <div class="saved-list" id="savedList">
+
+            <!-- JS генерує збережені елементи -->
+            <!--
+            <div class="saved-item">
+                <h3>Київ</h3>
+                <p>PM2.5: 19</p>
+                <button class="btn-small remove-btn">Видалити</button>
+            </div>
+            -->
+
+        </div>
+
+    </main>
+
+</body>
+</html>

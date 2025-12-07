@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoMonitoring – Карта</title>
+
+    <!-- Основні стилі -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/theme-dark.css">
+
+    <!-- Leaflet.js -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+    <!-- Бокове меню -->
+    <aside class="sidebar">
+        <div class="logo">EcoMonitoring</div>
+        <ul class="menu">
+            <li><a href="index.html">📈 Графік</a></li>
+            <li class="active"><a href="map.html">🗺 Карта</a></li>
+            <li><a href="sensors.html">🛰 Сенсори</a></li>
+            <li><a href="notifications.html">🔔 Сповіщення</a></li>
+            <li><a href="reports.html">📑 Звіти</a></li>
+            <li><a href="help.html">❓ Довідка</a></li>
+            <li><a href="settings.html">⚙ Налаштування</a></li>
+        </ul>
+    </aside>
+
+    <!-- Верхня панель -->
+    <header class="topbar">
+        <input class="search" type="text" placeholder="Пошук міста…">
+        <div class="top-info">
+            <span class="date">25 березня 2025</span>
+            <span class="weather">+4°C ☁️</span>
+        </div>
+        <button id="themeToggle" class="theme-btn">🌙</button>
+    </header>
+
+    <!-- Контент карти -->
+    <main class="content">
+
+        <h1 class="title">Карта стану довкілля – Україна</h1>
+
+        <!-- Контейнер карти -->
+        <div id="map" class="map-container"></div>
+
+        <!-- Праві картки -->
+        <section class="right-panel">
+
+            <!-- Блок середнього AQI -->
+            <div class="aqi-card">
+                <h3>Середній AQI</h3>
+                <p class="aqi-value">42</p>
+                <p class="aqi-status good">Добрий рівень</p>
+            </div>
+
+            <!-- Картка області -->
+            <div class="region-card">
+                <h3>Область: Київська</h3>
+                <p>PM2.5: 19 μg/m³</p>
+                <p>PM10: 31 μg/m³</p>
+                <p>CO₂: 421 ppm</p>
+                <p>Радіація: 0.11 μSv/h</p>
+            </div>
+
+            <!-- Новини -->
+            <div class="news-card">
+                <h3>Актуально в Україні</h3>
+                <ul>
+                    <li>⚠ Підвищення PM10 у Дніпропетровській області</li>
+                    <li>🌱 Нормалізація рівня CO₂ у Київській області</li>
+                    <li>💧 Відновлено моніторинг водойм у Львові</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <!-- Рейтинг міст (внизу) -->
+        <section class="cities-section">
+            <h2>Рейтинг міст за якістю повітря</h2>
+            <div class="cities-grid" id="citiesGridMap">
+                <!-- JS вставляє картки міст -->
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/map.js"></script>
+
+</body>
+</html>

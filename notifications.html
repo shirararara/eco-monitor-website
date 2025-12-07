@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoMonitoring – Сповіщення</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+
+    <script defer src="js/app.js"></script>
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">EcoMonitoring</div>
+        <ul class="menu">
+            <li><a href="index.html">📈 Графік</a></li>
+            <li><a href="map.html">🗺 Карта</a></li>
+            <li><a href="sensors.html">🛰 Сенсори</a></li>
+            <li class="active"><a href="notifications.html">🔔 Сповіщення</a></li>
+            <li><a href="reports.html">📑 Звіти</a></li>
+            <li><a href="help.html">❓ Довідка</a></li>
+            <li><a href="settings.html">⚙ Налаштування</a></li>
+            <li><a href="saved.html">💾 Збережені</a></li>
+        </ul>
+    </aside>
+
+    <!-- Topbar -->
+    <header class="topbar">
+        <input class="search" id="searchInput" type="text" placeholder="Пошук міст, сенсорів, сторінок…">
+        <div class="top-info">
+            <span class="date" id="dateField"></span>
+            <span class="weather">+4°C ☁️</span>
+        </div>
+        <button id="themeToggle" class="theme-btn">🌙</button>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="content notifications-layout">
+
+        <h1 class="page-title">Сповіщення системи</h1>
+
+        <div class="panel-card notifications-card">
+            <ul class="notifications-list" id="notificationsList">
+
+                <!-- JS генерує записи, приклад: -->
+                <!--
+                <li class="notif ok">
+                    <strong>Низький рівень PM2.5</strong>
+                    <span>Львів · 12:44</span>
+                </li>
+
+                <li class="notif warning">
+                    <strong>Підвищення PM2.5</strong>
+                    <span>Одеса · 12:41</span>
+                </li>
+
+                <li class="notif danger">
+                    <strong>Критичний рівень PM2.5!</strong>
+                    <span>Київ · 12:36</span>
+                </li>
+                -->
+
+            </ul>
+        </div>
+
+    </main>
+
+</body>
+</html>

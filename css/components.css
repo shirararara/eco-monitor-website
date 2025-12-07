@@ -1,0 +1,86 @@
+/* ============================================
+   PANEL CARDS
+   ============================================ */
+
+.panel-card {
+    background: var(--bg-panel);
+    padding: 20px;
+    border-radius: var(--radius);
+    transition: var(--transition);
+}
+
+.panel-card:hover {
+    background: var(--bg-hover);
+}
+
+/* Stat cards */
+
+.stat-card p {
+    font-size: 26px;
+    font-weight: 600;
+    margin-top: 6px;
+    color: var(--accent);
+}
+
+/* Notifications */
+
+.notifications-list {
+    list-style: none;
+}
+
+.notifications-list li {
+    padding: 14px 18px;
+    border-bottom: 1px solid #1f2329;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.notifications-list li.notif.ok strong {
+    color: #62e6c8;
+}
+.notifications-list li.notif.warning strong {
+    color: #e6d162;
+}
+.notifications-list li.notif.danger strong {
+    color: #e66262;
+}
+
+/* Saved items */
+
+.saved-item {
+    background: var(--bg-panel);
+    padding: 18px;
+    border-radius: var(--radius);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.remove-btn {
+    background: #e66262;
+    color: #fff;
+}
+
+/* Leaflet popup (темний стиль) */
+
+.leaflet-dark-popup .leaflet-popup-content-wrapper {
+    background: var(--bg-panel);
+    color: var(--text-main);
+    border-radius: var(--radius);
+    padding: 10px 14px;
+    box-shadow: 0 4px 22px rgba(0,0,0,0.35);
+}
+
+.leaflet-dark-popup .leaflet-popup-tip {
+    background: var(--bg-panel);
+}
+
+.popup-dark h3 {
+    margin: 0 0 6px;
+    color: var(--accent);
+}
+
+.aqi-green { color: #53E37A; }
+.aqi-yellow { color: #E3D253; }
+.aqi-red { color: #E35353; }
